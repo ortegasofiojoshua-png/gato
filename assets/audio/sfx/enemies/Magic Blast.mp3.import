@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://by0fypwt0qlo0"
+path="res://.godot/imported/Magic Blast.mp3-d1d062bc88fa46dce5042f3e8f044b07.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/sfx/enemies/Magic Blast.mp3"
+dest_files=["res://.godot/imported/Magic Blast.mp3-d1d062bc88fa46dce5042f3e8f044b07.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

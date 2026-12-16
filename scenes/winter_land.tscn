@@ -1,0 +1,520 @@
+[gd_scene format=3 uid="uid://bk8o3d3yxc844"]
+
+[ext_resource type="Texture2D" uid="uid://d4ibji5apn7tv" path="res://assets/Enviroment/winter/Gemini_Generated_Image_puntvpuntvpuntvp.jpeg" id="1_4qqqd"]
+[ext_resource type="Script" uid="uid://bq5he6a2g4ip" path="res://script/winter_land.gd" id="1_ywhp0"]
+[ext_resource type="Texture2D" uid="uid://djmunugdadbxq" path="res://assets/Enviroment/winter/foliage_tileset.png" id="2_u03x4"]
+[ext_resource type="Texture2D" uid="uid://dmqo5wri6syyg" path="res://assets/Enviroment/winter/3izRtP-Photoroom.png" id="3_4d08m"]
+[ext_resource type="Texture2D" uid="uid://cqemc27le8kbg" path="res://assets/Enviroment/winter/4LI_Bi-Photoroom.png" id="4_ywhp0"]
+[ext_resource type="PackedScene" uid="uid://cpxebyriudcda" path="res://scenes/gatoPlayer.tscn" id="5_ifqxa"]
+[ext_resource type="PackedScene" uid="uid://df64hgbvglfex" path="res://scenes/villain.tscn" id="6_u03x4"]
+[ext_resource type="PackedScene" uid="uid://cmew1tsyut8op" path="res://scenes/winter_portal.tscn" id="7_4d08m"]
+[ext_resource type="PackedScene" uid="uid://wvg4wqutk3ax" path="res://animals/deer/deer.tscn" id="9_tsp1j"]
+[ext_resource type="PackedScene" uid="uid://nrjyspspg8ak" path="res://animals/rabbit/rabbit.tscn" id="10_mxbe1"]
+[ext_resource type="PackedScene" uid="uid://c5o8yxhwb2ut" path="res://scenes/pause_menu.tscn" id="11_mxbe1"]
+[ext_resource type="PackedScene" uid="uid://lbbvjxnebsga" path="res://scenes/game_over.tscn" id="12_s882r"]
+[ext_resource type="Texture2D" uid="uid://bi3x0khcio85q" path="res://assets/Icy Blue Pixel Snowflake Icon.png" id="13_3betl"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tsp1j"]
+texture = ExtResource("1_4qqqd")
+0:0/size_in_atlas = Vector2i(104, 58)
+0:0/0 = 0
+0:0/0/y_sort_origin = -2000
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-1005.2026, 350.91565, -1067.3, -689.21674, -842.1968, -696.9789, 1012, -758.333, 1036, -326.333, 1028, 761.667, -1028, 713.667, -1060, 449.667, -844, 225.66699, -828, 481.667, -404, 473.667, -396, 361.667, -84, 345.667, -92, 297.667, -116, 185.66699, -116, 25.666992, 132, 17.666992, 216.41107, 116.75903, 349.9676, 129.12537, 556, 385.667, 556, 473.667, 823.12006, 465.74973, 820, 281.667, 660, 273.667, 468, 57.666992, 458.5948, -4.1968994, 837.1608, -229.60419, 812.18274, -319.93823, 196, -302.333, 197.01105, -230.9859, 76, -214.33301, 76, -174.33301, -124, -174.33301, -140, -230.33301, -692, -198.33301, -692, -278.333, -834.4346, -301.10767, -834.4346, 9.379639, -773.01056, 52.65692, -747.35046, 33.411865, -708.8603, 33.411865, -696.0303, -24.323364, -574.1448, -24.323364, -574.1448, 14.166809, -509.9945, 26.996826, -484.3344, 65.487, -458.67432, 97.56213, -447.20758, 98.52463, -429.102, 105.76688, -421.85977, 214.4003, -472.55536, 246.99033, -612.6349, 245.10767, -625.9733, 301.70514, -747.35046, 296.42786, -766.7171, 338.91708)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mxbe1"]
+texture = ExtResource("2_u03x4")
+0:0/size_in_atlas = Vector2i(4, 4)
+0:0/0 = 0
+0:0/0/y_sort_origin = 18
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-5.698353, 12.576218, 2.3896294, 11.473309, 14.521606, 28.752182, -13.051064, 29.11982)
+8:0/size_in_atlas = Vector2i(4, 4)
+8:0/0 = 0
+8:0/0/y_sort_origin = 18
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-2.757267, 22.87001, 3.1249008, 22.87001, 6.4336205, 32.060905, -3.1249046, 30.590363)
+4:14/size_in_atlas = Vector2i(4, 2)
+4:14/0 = 0
+4:14/0/y_sort_origin = 13
+4:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-27.388853, 9.267494, 25.550674, 9.267494, 25.183037, 14.414391, -25.550676, 14.414391)
+16:13/size_in_atlas = Vector2i(4, 4)
+16:13/0 = 0
+16:13/0/y_sort_origin = 10
+16:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-21.506683, 0.8118744, 12.683426, 1.179512, 21.139046, 14.782028, -15.624516, 12.943848)
+25:14/size_in_atlas = Vector2i(2, 2)
+25:14/0 = 0
+25:14/0/y_sort_origin = 10
+25:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 4.120598, 12.315788, 2.650055, 14.889244, 14.782028, -9.742344, 14.046761)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_s882r"]
+texture = ExtResource("3_4d08m")
+33:25/size_in_atlas = Vector2i(7, 7)
+33:25/0 = 0
+33:25/0/y_sort_origin = 24
+33:25/0/physics_layer_0/polygon_0/points = PackedVector2Array(-41.71478, -0.96434784, 46.559082, 6.0329666, 40.638275, 46.402115, -11.572487, 28.639694, -44.406055, 27.024925)
+41:26/size_in_atlas = Vector2i(7, 5)
+41:26/0 = 0
+41:26/0/y_sort_origin = 24
+25:34/size_in_atlas = Vector2i(7, 5)
+25:34/0 = 0
+25:34/0/y_sort_origin = 24
+25:34/0/physics_layer_0/polygon_0/points = PackedVector2Array(-34.179207, 11.9537735, -13.187248, 6.571228, -11.034233, 28.639694, -45.482567, 29.716202)
+25:34/0/physics_layer_0/polygon_1/points = PackedVector2Array(21.261086, 5.494713, 47.097343, 12.492035, 51.40339, 32.945732, 17.493301, 28.639694)
+33:34/size_in_atlas = Vector2i(7, 6)
+33:34/0 = 0
+33:34/0/y_sort_origin = 24
+33:34/0/physics_layer_0/polygon_0/points = PackedVector2Array(-35.25572, 10.877266, 43.32955, 9.262497, 42.791298, 27.563179, -36.33223, 28.639694)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3betl"]
+texture = ExtResource("4_ywhp0")
+3:1/0 = 0
+4:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+15:1/0 = 0
+22:1/0 = 0
+23:1/0 = 0
+27:1/0 = 0
+28:1/0 = 0
+45:1/0 = 0
+46:1/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+16:2/0 = 0
+19:2/0 = 0
+20:2/0 = 0
+21:2/0 = 0
+22:2/0 = 0
+23:2/0 = 0
+24:2/0 = 0
+26:2/0 = 0
+27:2/0 = 0
+28:2/0 = 0
+32:2/0 = 0
+33:2/0 = 0
+34:2/0 = 0
+35:2/0 = 0
+38:2/0 = 0
+39:2/0 = 0
+40:2/0 = 0
+41:2/0 = 0
+44:2/0 = 0
+45:2/0 = 0
+46:2/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+13:3/0 = 0
+14:3/0 = 0
+15:3/0 = 0
+16:3/0 = 0
+17:3/0 = 0
+19:3/0 = 0
+20:3/0 = 0
+21:3/0 = 0
+22:3/0 = 0
+23:3/0 = 0
+25:3/0 = 0
+26:3/0 = 0
+27:3/0 = 0
+28:3/0 = 0
+29:3/0 = 0
+31:3/0 = 0
+32:3/0 = 0
+33:3/0 = 0
+34:3/0 = 0
+35:3/0 = 0
+37:3/0 = 0
+38:3/0 = 0
+39:3/0 = 0
+40:3/0 = 0
+41:3/0 = 0
+44:3/0 = 0
+45:3/0 = 0
+46:3/0 = 0
+47:3/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+16:4/0 = 0
+17:4/0 = 0
+19:4/0 = 0
+20:4/0 = 0
+21:4/0 = 0
+22:4/0 = 0
+23:4/0 = 0
+25:4/0 = 0
+26:4/0 = 0
+27:4/0 = 0
+28:4/0 = 0
+29:4/0 = 0
+30:4/0 = 0
+31:4/0 = 0
+32:4/0 = 0
+33:4/0 = 0
+34:4/0 = 0
+35:4/0 = 0
+36:4/0 = 0
+37:4/0 = 0
+38:4/0 = 0
+39:4/0 = 0
+40:4/0 = 0
+41:4/0 = 0
+42:4/0 = 0
+44:4/0 = 0
+45:4/0 = 0
+46:4/0 = 0
+47:4/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+16:5/0 = 0
+17:5/0 = 0
+20:5/0 = 0
+21:5/0 = 0
+22:5/0 = 0
+26:5/0 = 0
+27:5/0 = 0
+28:5/0 = 0
+29:5/0 = 0
+32:5/0 = 0
+33:5/0 = 0
+34:5/0 = 0
+35:5/0 = 0
+38:5/0 = 0
+39:5/0 = 0
+40:5/0 = 0
+41:5/0 = 0
+44:5/0 = 0
+45:5/0 = 0
+46:5/0 = 0
+47:5/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+15:7/0 = 0
+16:7/0 = 0
+21:7/0 = 0
+26:7/0 = 0
+33:7/0 = 0
+34:7/0 = 0
+37:7/0 = 0
+38:7/0 = 0
+39:7/0 = 0
+40:7/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+11:8/0 = 0
+14:8/0 = 0
+15:8/0 = 0
+16:8/0 = 0
+17:8/0 = 0
+20:8/0 = 0
+21:8/0 = 0
+22:8/0 = 0
+25:8/0 = 0
+26:8/0 = 0
+27:8/0 = 0
+28:8/0 = 0
+29:8/0 = 0
+33:8/0 = 0
+34:8/0 = 0
+35:8/0 = 0
+37:8/0 = 0
+38:8/0 = 0
+39:8/0 = 0
+40:8/0 = 0
+41:8/0 = 0
+44:8/0 = 0
+45:8/0 = 0
+46:8/0 = 0
+47:8/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+11:9/0 = 0
+12:9/0 = 0
+13:9/0 = 0
+14:9/0 = 0
+15:9/0 = 0
+16:9/0 = 0
+17:9/0 = 0
+19:9/0 = 0
+20:9/0 = 0
+21:9/0 = 0
+22:9/0 = 0
+23:9/0 = 0
+25:9/0 = 0
+26:9/0 = 0
+27:9/0 = 0
+28:9/0 = 0
+29:9/0 = 0
+30:9/0 = 0
+31:9/0 = 0
+32:9/0 = 0
+33:9/0 = 0
+34:9/0 = 0
+35:9/0 = 0
+37:9/0 = 0
+38:9/0 = 0
+39:9/0 = 0
+40:9/0 = 0
+41:9/0 = 0
+43:9/0 = 0
+44:9/0 = 0
+45:9/0 = 0
+46:9/0 = 0
+47:9/0 = 0
+48:9/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+5:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+9:10/0 = 0
+10:10/0 = 0
+11:10/0 = 0
+13:10/0 = 0
+14:10/0 = 0
+15:10/0 = 0
+16:10/0 = 0
+17:10/0 = 0
+19:10/0 = 0
+20:10/0 = 0
+21:10/0 = 0
+22:10/0 = 0
+23:10/0 = 0
+24:10/0 = 0
+25:10/0 = 0
+26:10/0 = 0
+27:10/0 = 0
+28:10/0 = 0
+29:10/0 = 0
+30:10/0 = 0
+31:10/0 = 0
+32:10/0 = 0
+33:10/0 = 0
+34:10/0 = 0
+35:10/0 = 0
+36:10/0 = 0
+37:10/0 = 0
+38:10/0 = 0
+39:10/0 = 0
+40:10/0 = 0
+41:10/0 = 0
+42:10/0 = 0
+43:10/0 = 0
+44:10/0 = 0
+45:10/0 = 0
+46:10/0 = 0
+47:10/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+9:11/0 = 0
+10:11/0 = 0
+11:11/0 = 0
+14:11/0 = 0
+15:11/0 = 0
+16:11/0 = 0
+17:11/0 = 0
+20:11/0 = 0
+21:11/0 = 0
+22:11/0 = 0
+23:11/0 = 0
+26:11/0 = 0
+27:11/0 = 0
+28:11/0 = 0
+29:11/0 = 0
+32:11/0 = 0
+33:11/0 = 0
+34:11/0 = 0
+35:11/0 = 0
+38:11/0 = 0
+39:11/0 = 0
+40:11/0 = 0
+41:11/0 = 0
+42:11/0 = 0
+44:11/0 = 0
+45:11/0 = 0
+46:11/0 = 0
+19:13/size_in_atlas = Vector2i(6, 5)
+19:13/0 = 0
+19:13/0/y_sort_origin = 24
+19:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-23.477852, 0.052322388, 29.253155, 9.845226, 29.253155, 25.915627, -34.275154, 14.616127)
+25:13/size_in_atlas = Vector2i(5, 5)
+25:13/0 = 0
+25:13/0/y_sort_origin = 24
+25:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-15.44265, 6.580925, 16.698154, 7.3342247, 31.513058, 24.660126, 3.138752, 33.448627, -18.20475, 22.902428)
+37:13/size_in_atlas = Vector2i(6, 5)
+37:13/0 = 0
+37:13/0/y_sort_origin = 24
+37:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-25.988852, 0.8056259, 25.486656, 5.5765266, 32.266354, 23.906826, 0.87885284, 34.955227, -31.764153, 10.347427)
+31:13/size_in_atlas = Vector2i(6, 5)
+31:13/0 = 0
+31:13/0/y_sort_origin = 20
+31:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-25.988852, 0.8056259, 23.226753, -1.7053757, 29.504253, 15.118328, -2.3854485, 26.920029, -31.764153, 10.347427)
+43:13/size_in_atlas = Vector2i(6, 5)
+43:13/0 = 0
+43:13/0/y_sort_origin = 24
+43:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32.01525, -5.7229767, 30.508656, 9.343025, 32.266354, 23.906826, -6.4030495, 16.624928, -33.521854, 5.325424)
+19:19/size_in_atlas = Vector2i(5, 5)
+19:19/0 = 0
+19:19/0/y_sort_origin = 24
+19:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-19.46025, 6.3298264, 29.002056, 4.823223, 27.746555, 19.889229, 3.8920517, 32.94643, -18.45585, 23.655727)
+25:19/size_in_atlas = Vector2i(6, 5)
+25:19/0 = 0
+25:19/0/y_sort_origin = 24
+25:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-19.46025, 6.3298264, 29.002056, 4.823223, 27.746555, 19.889229, 3.8920517, 32.94643, -18.45585, 23.655727)
+37:19/size_in_atlas = Vector2i(6, 5)
+37:19/0 = 0
+37:19/0/y_sort_origin = 24
+37:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-23.226751, -1.7053757, 22.222355, 4.321026, 21.217953, 27.924427, -6.9052486, 23.404629, -34.275154, 12.6073265)
+31:19/size_in_atlas = Vector2i(5, 5)
+31:19/0 = 0
+31:19/0/y_sort_origin = 24
+31:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-19.46025, 6.3298264, 22.222355, 4.321026, 30.759754, 26.920029, -6.4030495, 35.206326, -18.45585, 23.655727)
+
+[sub_resource type="TileSet" id="TileSet_lfkbx"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_tsp1j")
+sources/1 = SubResource("TileSetAtlasSource_mxbe1")
+sources/2 = SubResource("TileSetAtlasSource_s882r")
+sources/3 = SubResource("TileSetAtlasSource_3betl")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lfkbx"]
+size = Vector2(43, 68)
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_xotn2"]
+particle_flag_disable_z = true
+emission_shape = 3
+emission_box_extents = Vector3(999, 600, 1)
+direction = Vector3(0, 1, 0)
+spread = 35.0
+initial_velocity_min = 8.0
+initial_velocity_max = 18.0
+angular_velocity_min = -1.6093254e-05
+angular_velocity_max = 89.999985
+gravity = Vector3(0, 12, 0)
+linear_accel_min = -2.0000021
+linear_accel_max = 1.9999977
+scale_min = 0.5
+
+[node name="winterLand" type="Node2D" unique_id=1056853486]
+y_sort_enabled = true
+script = ExtResource("1_ywhp0")
+
+[node name="TileMap" type="TileMap" parent="." unique_id=1702939948]
+y_sort_enabled = true
+position = Vector2(152, -229)
+tile_set = SubResource("TileSet_lfkbx")
+format = 2
+layer_0/name = "ground"
+layer_0/y_sort_enabled = true
+layer_0/tile_data = PackedInt32Array(1900585, 0, 0, 917526, 2686978, 26, 983062, 2686978, 26, 3604472, 2031619, 13)
+layer_1/name = "plants"
+layer_1/y_sort_enabled = true
+layer_1/tile_data = PackedInt32Array(3342333, 524289, 0, 3080198, 524289, 0, 2162707, 524289, 0, 2686997, 524289, 0, 3080228, 524289, 0, 3145753, 524289, 0, 3604487, 524289, 0, 2818061, 524289, 0, 1835016, 524289, 0, 1900579, 524289, 0, 1310750, 524289, 0, 1441808, 524289, 0, 1966132, 524289, 0, 3407957, 524289, 0, 3145816, 524289, 0, 3604569, 524289, 0, 2031684, 524289, 0, 1310762, 524289, 0, 852056, 524289, 0, 655426, 524289, 0, 983046, 524289, 0, 458770, 524289, 0, 786471, 524289, 0, 2293805, 524289, 0, 2818090, 524289, 0, 1966119, 524289, 0, 2490428, 524289, 0, 2949181, 524289, 0, 1114161, 1, 0, 1704000, 1, 0, 1048638, 1, 0, 1179729, 1, 0, 1441865, 1, 0, 1966106, 1, 0, 1376264, 1, 0, 655389, 1, 0, 720910, 1, 0, 1114129, 1, 0, 2424843, 1, 0, 2424836, 1, 0, 2752506, 1, 0, 3473427, 1, 0, 3276826, 1, 0, 3407924, 1, 0, 2359333, 1, 0, 1310757, 1, 0, 1769519, 1, 0, 2555957, 1, 0, 2162769, 1, 0, 1966154, 1, 0, 2424830, 1048577, 13, 1572876, 1048577, 13, 1704005, 1048577, 13, 2424863, 1048577, 13, 3080222, 262145, 14, 2424849, 262145, 14, 1114138, 262145, 14, 3342349, 1638401, 14, 3145747, 1638401, 14, 3276802, 1638401, 14, 3670016, 1638401, 14, 2686992, 1638401, 14, 2097182, 1638401, 14, 1245196, 1638401, 14, 1048607, 1638401, 14, 1179682, 1638401, 14, 1048586, 1638401, 14, 1048622, 1638401, 14, 1179692, 1638401, 14, 1835067, 1638401, 14, 2031680, 1638401, 14, 3342426, 1638401, 14, 3145811, 1638401, 14, 3539019, 1638401, 14, 3407944, 1638401, 14, 3014724, 1638401, 14, 2752576, 1638401, 14, 2031620, 1638401, 14, 2555945, 1638401, 14, 917526, 2686978, 26, 720887, 2162690, 25, 1245236, 1638402, 34, 1572856, 2162690, 34, 720955, 2162690, 34, 3538969, 1245187, 19, 1179724, 2031619, 19, 1048643, 2031619, 19, 786514, 2424835, 13, 2621488, 2031619, 13, 1114114, 1638403, 13, 2162714, 1638403, 13, 1966093, 2818051, 13, 3473419, 1245187, 13)
+
+[node name="CharacterBody2D" parent="." unique_id=1972376598 instance=ExtResource("5_ifqxa")]
+position = Vector2(110, 650)
+
+[node name="villain" parent="." unique_id=492169871 instance=ExtResource("6_u03x4")]
+position = Vector2(987, 167)
+
+[node name="EncounterZone" type="Area2D" parent="." unique_id=1328511787]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="EncounterZone" unique_id=1550967492]
+position = Vector2(594, 182)
+shape = SubResource("RectangleShape2D_lfkbx")
+
+[node name="SpawnPoints" type="Node2D" parent="EncounterZone" unique_id=214297071]
+
+[node name="Marker2D" type="Marker2D" parent="EncounterZone/SpawnPoints" unique_id=1297765989]
+position = Vector2(979, 152)
+
+[node name="Marker2D2" type="Marker2D" parent="EncounterZone/SpawnPoints" unique_id=655281401]
+position = Vector2(952, 179)
+
+[node name="Marker2D3" type="Marker2D" parent="EncounterZone/SpawnPoints" unique_id=131209273]
+position = Vector2(986, 213)
+
+[node name="winterPortal" parent="." unique_id=2037146713 instance=ExtResource("7_4d08m")]
+position = Vector2(1307, 58)
+
+[node name="Deer" parent="." unique_id=352775662 instance=ExtResource("9_tsp1j")]
+position = Vector2(357, 124)
+
+[node name="Deer2" parent="." unique_id=442032227 instance=ExtResource("9_tsp1j")]
+position = Vector2(686, 520)
+
+[node name="Deer3" parent="." unique_id=1776547709 instance=ExtResource("9_tsp1j")]
+position = Vector2(1228, 225)
+
+[node name="Rabbit" parent="." unique_id=411820216 instance=ExtResource("10_mxbe1")]
+position = Vector2(497, 373)
+
+[node name="Rabbit2" parent="." unique_id=910278576 instance=ExtResource("10_mxbe1")]
+position = Vector2(225, 584)
+
+[node name="Rabbit3" parent="." unique_id=71202075 instance=ExtResource("10_mxbe1")]
+position = Vector2(1176, 103)
+
+[node name="PauseMenu" parent="." unique_id=541201196 instance=ExtResource("11_mxbe1")]
+
+[node name="GameOver" parent="." unique_id=1726579248 instance=ExtResource("12_s882r")]
+
+[node name="ForestParticles" type="GPUParticles2D" parent="." unique_id=305421367]
+z_index = 5
+position = Vector2(880, 387)
+amount = 35
+texture = ExtResource("13_3betl")
+lifetime = 7.0
+randomness = 1.0
+visibility_rect = Rect2(-567, -324, 2000, 1200)
+trail_lifetime = 7.0
+process_material = SubResource("ParticleProcessMaterial_xotn2")

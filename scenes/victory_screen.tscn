@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://b3bn0438hgs20"]
+
+[ext_resource type="Script" uid="uid://un21so7ljc7a" path="res://script/victory_screen.gd" id="1_ujlt3"]
+
+[node name="VictoryScreen" type="CanvasLayer" unique_id=618130325]
+script = ExtResource("1_ujlt3")
+
+[node name="Panel" type="Panel" parent="." unique_id=534167559]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -112.0
+offset_top = -94.0
+offset_right = 112.0
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=1340380100]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -98.0
+offset_top = -53.0
+offset_right = 99.0
+offset_bottom = 59.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VictoryTitle" type="Label" parent="Panel/VBoxContainer" unique_id=1881919851]
+layout_mode = 2
+text = "YOU WIN!!"
+horizontal_alignment = 1
+
+[node name="PlayAgainButton" type="Button" parent="Panel/VBoxContainer" unique_id=687113275]
+layout_mode = 2
+text = "PLAY AGIN"
+
+[node name="MainMenuButton" type="Button" parent="Panel/VBoxContainer" unique_id=1186068345]
+layout_mode = 2
+text = "MAIN MENU"

@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://b70x5esxxeoxt"]
+
+[ext_resource type="Script" uid="uid://dh65f751h0vlq" path="res://script/dialogue.gd" id="1_dwk8m"]
+
+[node name="DialogueUI" type="CanvasLayer" unique_id=252177716]
+script = ExtResource("1_dwk8m")
+
+[node name="Panel" type="Panel" parent="." unique_id=2100179950]
+custom_minimum_size = Vector2(650, 150)
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=361428165]
+layout_mode = 1
+offset_left = 23.0
+offset_top = 16.0
+offset_right = 632.0
+offset_bottom = 141.0
+
+[node name="NPCName" type="Label" parent="Panel/VBoxContainer" unique_id=1550859911]
+layout_mode = 2
+text = "Forest Guide"
+
+[node name="DialogueText" type="Label" parent="Panel/VBoxContainer" unique_id=719869220]
+layout_mode = 2
+size_flags_vertical = 3
+autowrap_mode = 2
+
+[node name="ContinueButton" type="Button" parent="Panel/VBoxContainer" unique_id=296504270]
+layout_mode = 2
+text = "Continue"

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://smrfhfi4eyhr"
+path="res://.godot/imported/Summoning Dead Dark SPELL SOUND FX (NO Copyright).mp3-a83db3a06fe9030f4a8859a06bc7071a.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/sfx/villain/Summoning Dead Dark SPELL SOUND FX (NO Copyright).mp3"
+dest_files=["res://.godot/imported/Summoning Dead Dark SPELL SOUND FX (NO Copyright).mp3-a83db3a06fe9030f4a8859a06bc7071a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

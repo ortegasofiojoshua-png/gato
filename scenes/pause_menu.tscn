@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://c5o8yxhwb2ut"]
+
+[ext_resource type="Script" uid="uid://ca3341snhuwjb" path="res://script/pause_menu.gd" id="1_n87rw"]
+
+[node name="PauseMenu" type="CanvasLayer" unique_id=541201196]
+process_mode = 3
+script = ExtResource("1_n87rw")
+
+[node name="Panel" type="Panel" parent="." unique_id=1820257002]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -133.0
+offset_top = -92.0
+offset_right = 144.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=1071620596]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -127.5
+offset_top = -84.0
+offset_right = 125.0
+offset_bottom = 94.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PauseTitle" type="Label" parent="Panel/VBoxContainer" unique_id=1668825636]
+layout_mode = 2
+text = "PAUSED"
+horizontal_alignment = 1
+
+[node name="ResumeButton" type="Button" parent="Panel/VBoxContainer" unique_id=501281423]
+layout_mode = 2
+text = "RESUME"
+
+[node name="MainMenuButton" type="Button" parent="Panel/VBoxContainer" unique_id=296479796]
+layout_mode = 2
+text = "MAIN MENU"

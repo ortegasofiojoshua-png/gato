@@ -11,14 +11,27 @@ config_version=5
 [application]
 
 config/name="New Game Project"
-run/main_scene="uid://b14su7y03e3ac"
+run/main_scene="uid://2yvq6yiiep7y"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+SceneTransition="*uid://b4ptdlrv6gkl4"
+AudioManager="*uid://y6bbeosxj5to"
 
 [display]
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+
+[input]
+
+interact={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":16,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":69,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+]
+}
 
 [physics]
 

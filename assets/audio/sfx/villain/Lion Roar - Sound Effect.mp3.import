@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://crts8tyxwgvaq"
+path="res://.godot/imported/Lion Roar - Sound Effect.mp3-f504d5ae04e4a3f7469c3049bd423e1d.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/sfx/villain/Lion Roar - Sound Effect.mp3"
+dest_files=["res://.godot/imported/Lion Roar - Sound Effect.mp3-f504d5ae04e4a3f7469c3049bd423e1d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

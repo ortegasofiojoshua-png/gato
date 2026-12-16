@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://lbbvjxnebsga"]
+
+[ext_resource type="Script" uid="uid://gsikayv8xffk" path="res://script/game_over.gd" id="1_xeevv"]
+
+[node name="GameOver" type="CanvasLayer" unique_id=1726579248]
+script = ExtResource("1_xeevv")
+
+[node name="Panel" type="Panel" parent="." unique_id=1760857272]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -136.0
+offset_top = -97.0
+offset_right = 125.0
+offset_bottom = 114.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=1217733931]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -117.5
+offset_top = -73.5
+offset_right = 117.5
+offset_bottom = 60.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GameOverTitle" type="Label" parent="Panel/VBoxContainer" unique_id=1147478553]
+layout_mode = 2
+text = "GAME OVER"
+horizontal_alignment = 1
+
+[node name="RetryButton" type="Button" parent="Panel/VBoxContainer" unique_id=9019076]
+layout_mode = 2
+text = "RETRY"
+
+[node name="MainMenuButton" type="Button" parent="Panel/VBoxContainer" unique_id=1114247627]
+layout_mode = 2
+text = "MAIN MENU"
